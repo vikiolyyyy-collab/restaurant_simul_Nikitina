@@ -35,3 +35,16 @@
 javac --release 17 -encoding UTF-8 -d out src/main/java/restaurant/*.java src/test/java/restaurant/*.java
 java -cp out restaurant.SimulationTest
 ```
+## Демонстрация работы программы
+
+### Настройки симуляции
+![Настройки](screenshots/settings.png)
+
+### Работа ресторана
+![Симуляция](screenshots/simulation.png)
+
+### Журнал событий
+![Журнал событий](screenshots/logs.png)
+
+### Итоговый отчёт
+![Отчёт](screenshots/report.png)
